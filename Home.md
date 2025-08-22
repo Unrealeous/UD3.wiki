@@ -41,6 +41,12 @@ Join the UD3 community Discord server for support and collaboration.
 5. See the reference pages for a list of available [commands](Commands) and [parameters](Parameters).
 6. Make sparks (the good kind)
 
+## Useful external links
+1. Where UD3 all started (provides a lot of useful background information https://highvoltageforum.net/index.php?topic=188.0
+2. Setting up UD3 and FiberLink 
+- [NextGEN DRSSTC UD3: Unboxing, Soldering, Startup and Software](https://www.youtube.com/watch?v=pOGVLlx-mlI) 
+- [Tesla Coil UD3 Connection, Setup and Software Test](https://www.youtube.com/watch?v=O7194nPNThk)
+
 ## Pinout for the Impatient
 ![Pinout](https://github.com/Netzpfuscher/UD3/blob/master/wiki/connections.png)
 
@@ -51,6 +57,7 @@ Configure your serial connection. The default baudrate is 460800. It is sufficie
 
 If you want to connect to Teslaterm or UD3-Node you need to enable MIN:  
 `set min_enable 1`
+<span style="color: orange;">Deprecated: If this command is not found, it is because it has been removed as it is now ALWAYS enabled.</span>
 
 You need to have a feedback transformer which results in round about 1,5A at absolute peak current.
 Setup your feedback current transformer (CT1) example: 1:1000  

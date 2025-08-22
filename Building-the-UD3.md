@@ -1,6 +1,8 @@
 ![pcb](images/PCB.png)
 The UD3 and the 4 break-away gate drive PCBs
 
+If you want a UD3 board that has been designed for SMD assembly by JLCPCB, consider https://github.com/TMaxElectronics/UD3.1   This uses the same firmware as UD3
+
 ## Notes
 * There are 4 small gate drive boards attached to the main UD3 PCB with break-away tabs in the gerber files.  These are not part of the UD3B and are not needed for its operation.  Either edit them out of the board files or cut them off after receiving the PCB.
 
