@@ -55,10 +55,6 @@ After flashing connect to the USB-Port and connect to the virtual serial port wi
 
 Configure your serial connection. The default baudrate is 460800. It is sufficient.
 
-If you want to connect to Teslaterm or UD3-Node you need to enable MIN:  
-`set min_enable 1`
-<span style="color: orange;">Deprecated: If this command is not found, it is because it has been removed as it is now ALWAYS enabled.</span>
-
 You need to have a feedback transformer which results in round about 1,5A at absolute peak current.
 Setup your feedback current transformer (CT1) example: 1:1000  
 `set ct1_ratio 1000`
@@ -96,7 +92,7 @@ be set in the start oscillator:
 Save everyting in the EEPROM:  
 `eeprom save`
 
-If you have enabled MIN, you need to restart your coil [reset]. You can test everything with the 
+You can test everything with the 
 transient mode:  
 `set watchdog 0` (to disable watchdog)  
 `kill reset` (to clear all faults)  
