@@ -7,7 +7,9 @@
 * **GDT1, GDT2** Gate driver outputs to be connected to the external gate transformers.  The UD3 requires two separate gate drive transformers - one for the left side of the bridge (GDT1), and one for the right (GDT2) in order to implement pulse skipping.  The technique of putting all 4 GDT wires on a single core will not work.  The waveform on the two pins of GDT1 are the inverse of each other.  Similarly, the two pins of GD2 are the inverse of each other.<br>
 ![gate drive connections](images/gateDrive.png)
 
-* **Current Transformer (CT)** The input from the current transformer to provide feedback.  Polarization does not matter.  You need to adjust the turns ratio on the transformer to result in about 1.5A at absolute peak current.
+* **Current Transformer (CT)** The input from the current transformer to provide feedback.  Polarization does not matter.  You need to adjust the turns ratio on the transformer to result in about 1.5A at absolute peak current.  The general rule is to allow about 25% headroom.  The OCP DAC can output 4V.  The primary current ADC can measure 5V.  So a 1:300 CT is good for 360A OCP, and measure 450A overshoots. 
+
+If you were aiming for 1200 amps you could expect 1500 peak, so OCD should be 1000/1
 
 * **THR1, THR2** Optional thermistors to determine temperature and perform various functions (enable fan, disable bridge on overtemperature, etc).  The set-points and function to perform are specified via command line parameters.  The thermistors are of type B57875S0103J002 (or similar).
 
