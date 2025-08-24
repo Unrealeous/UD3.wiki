@@ -25,11 +25,17 @@
 * To enable the gate drive outputs for scoping:
 
   1. Make sure the fault light is off.  You can use `alarms get` to see what is causing the fault.  Common causes are watchdog and undervoltage (is 24V applied to DCIN?).  Once the problem has been corrected, clear the fault state with `kill reset`.
+  2. `signals` (ensure everything is green, bus status can be off)
+  3. `get hw_rev` (ensure it is 1)
+  4. `set max_fb_errors 0` (otherwise it will throw error as it detects no feedback)
   2. `set pw 30` (for 30us ontime) 
   3. `tr start`  (start transient (DRSSTC) mode)<br/><br/>
+
 
 * If no feedback is detected on the CT connector the UD3 will use an internal oscillator running at `start_freq`, which can be adjusted via the `set` command.  For testing, the CT input can be connected to a signal generator.  Care must be taken here to ensure the CT inputs are floating (not connected to ground).  Some signal generators have this as a feature, or you can plug the signal generator power cord into an isolation transformer.  Yet another method is to pass the signal generator output through a 1:1 transformer (like a GDT) before connecting to CT.  A POS584NL gate drive transformer works here.  This particular transformer will saturate (and the output will be distorted and attenuated) if the frequency is too low, but it worked fine at around 63Khz.
 ![CT signals](images/CTsignals.png)
 CT signals (ZCDA and ZCDB) using a signal generator sine wave at 73kHz.
 
 * A speaker can be connected to TP6 (Expansion 1 connector, pin 8) to test the MIDI output.  Be sure to use an amplified speaker - it is possible to burn out the PSoC when doing this without an amplifier.
+
+* Once you have finished testing, make sure you solder JP12 and JP14 (near the gate drive ICs)
