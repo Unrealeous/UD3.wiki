@@ -29,6 +29,7 @@
   3. `get hw_rev` (ensure it is 1)
   4. `set max_fb_errors 0` (otherwise it will throw error as it detects no feedback)
   2. `set pw 30` (for 30us ontime) 
+  3. `set pwd 100` (for 80us pulsewidth)
   3. `tr start`  (start transient (DRSSTC) mode)<br/><br/>
 
 
