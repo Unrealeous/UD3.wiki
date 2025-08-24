@@ -24,9 +24,9 @@
 
 * To enable the gate drive outputs for scoping:
 
-  1. Make sure the fault light is off.  You can use `alarms get` to see what is causing the fault.  Common causes are watchdog and undervoltage (is 24V applied to DCIN?).  Once the problem has been corrected, clear the fault state with `kill reset`.
+  1. Make sure the fault light is off.  You can use `alarms get` to see what is causing the fault.  Common causes are watchdog and undervoltage (is 24V applied to DCIN?).  Once the problem has been corrected, clear the fault state with `kill reset`.  It will still work with the **COM: MIN reset alarm**
   2. `signals` (ensure everything is green, bus status can be off)
-  3. `get hw_rev` (ensure it is 1)
+  3. `get hw_rev` (ensure it is 1 or 2 if you are using the 3.1c board)
   4. `set max_fb_errors 0` (otherwise it will throw error as it detects no feedback)
   2. `set pw 30` (for 30us ontime) 
   3. `set pwd 100` (for 80us pulsewidth)
