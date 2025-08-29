@@ -56,6 +56,16 @@ Open the windows Device Manager.  Find the device.  Ideally you want to see it a
 
 ![Alt text](./images/kitprog%20properties.webp "Driver details for KitProg")
 
+## Recovering from a bricked PSOC
+
+You can program it over USB, if it's bricked
+With the UART bootloader windows software from cypress.
+
+
+![bootloaderhost](https://github.com/user-attachments/assets/36fcd767-e204-4c79-9d11-4b0294c43ff8)
+
+Connect your UD3 with USB. Load the cyacd in the bootloader tool (should be installed if you have psoc creator) select the correct COM. Hit program
+
 ## TeslaTerm with FiberNet
 Firmware updates can be provided to the UD3 through Teslaterm using the same connection used for normal operations. This avoids having to pull the UD3 from the coil for every update, making firmware updates "in the field" feasible.
 
